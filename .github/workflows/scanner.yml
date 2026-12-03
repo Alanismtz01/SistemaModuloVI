@@ -2,9 +2,12 @@ name: Automated Market Scanner
 
 on:
   schedule:
-    # Se ejecuta de lunes a viernes a las 22:00 UTC (al cierre de mercados)
+    # Se ejecuta de lunes a viernes a las 22:00 UTC
     - cron: '0 22 * * 1-5'
-  workflow_dispatch: # Permite lanzarlo manualmente desde la pestaña "Actions" en GitHub
+  workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   run-scanner:

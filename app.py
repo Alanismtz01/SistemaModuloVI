@@ -335,6 +335,8 @@ with tab_backtest:
             )
         
         df_bt, cols_retornos = calcular_rendimientos(df_chart.copy(), 'Close', [estrategia_visual])
+        st.write("Columnas de retornos:", cols_retornos)
+    
         nombre_estrategia = estrategia_visual.replace('Pos_', '')
         df_metrics = calcular_metricas(df_bt, cols_retornos, [nombre_estrategia])
         
